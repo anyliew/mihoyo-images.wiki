@@ -2,7 +2,7 @@
 
 > 🤖 本页由 GitHub Actions 自动生成。
 >
-> 最后更新：2026-11-24 22:54 (SGT) ｜ 原神 `7.2.53`（[https://gi.nanoka.cc/character](https://gi.nanoka.cc/character)） ｜ 星铁 `4.7.53`（[https://hsr.nanoka.cc/character](https://hsr.nanoka.cc/character)） ｜ 统计目录：`normal-character`
+> 最后更新：2026-11-24 23:12 (SGT) ｜ 原神 `7.2.53`（[https://gi.nanoka.cc/character](https://gi.nanoka.cc/character)） ｜ 星铁 `4.7.53`（[https://hsr.nanoka.cc/character](https://hsr.nanoka.cc/character)） ｜ 统计目录：`normal-character`
 
 🏠 [首页](https://github.com/anyliew/mihoyo-images/wiki/Home) ｜ 📊 [统计总览](https://github.com/anyliew/mihoyo-images/wiki/米哈游角色图片资源统计) ｜ 🔖 [角色对照](https://github.com/anyliew/mihoyo-images/wiki/角色名称与ID对照表) ｜ 📦 [主仓库](https://github.com/anyliew/mihoyo-images)
 
@@ -79,7 +79,7 @@
 | 10000059 | 鹿野院平藏 | Shikanoin Heizou | 风 / 法器 | 3 | [查看](https://gi.nanoka.cc/character/10000059) |
 | 10000060 | 夜兰 | Yelan | 水 / 弓 | 21 | [查看](https://gi.nanoka.cc/character/10000060) |
 | 10000061 | 绮良良 | Kirara | 草 / 单手剑 | 13 | [查看](https://gi.nanoka.cc/character/10000061) |
-| 10000062 | 埃洛伊 | Aloy | 冰 / 弓 | 2 | [查看](https://gi.nanoka.cc/character/10000062) |
+| 10000062 | 埃洛伊 | Aloy | 冰 / 弓 | 1 | [查看](https://gi.nanoka.cc/character/10000062) |
 | 10000063 | 申鹤 | Shenhe | 冰 / 长柄武器 | 15 | [查看](https://gi.nanoka.cc/character/10000063) |
 | 10000064 | 云堇 | Yun Jin | 岩 / 长柄武器 | 8 | [查看](https://gi.nanoka.cc/character/10000064) |
 | 10000065 | 久岐忍 | Kuki Shinobu | 雷 / 单手剑 | 18 | [查看](https://gi.nanoka.cc/character/10000065) |
@@ -153,7 +153,7 @@
 | 10000121 | 爱诺 | Aino | 水 / 大剑 | 11 | [查看](https://gi.nanoka.cc/character/10000121) |
 | 10000122 | 奈芙尔 | Nefer | 草 / 法器 | 9 | [查看](https://gi.nanoka.cc/character/10000122) |
 | 10000123 | 杜林 | Durin | 火 / 单手剑 | 6 | [查看](https://gi.nanoka.cc/character/10000123) |
-| 10000124 | 雅珂达 | Jahoda | 风 / 弓 | 0 | [查看](https://gi.nanoka.cc/character/10000124) |
+| 10000124 | 雅珂达 | Jahoda | 风 / 弓 | — | [查看](https://gi.nanoka.cc/character/10000124) |
 | 10000125 | 哥伦比娅 | Columbina | 水 / 法器 | 34 | [查看](https://gi.nanoka.cc/character/10000125) |
 | 10000126 | 兹白 | Zibai | 岩 / 单手剑 | 10 | [查看](https://gi.nanoka.cc/character/10000126) |
 | 10000127 | 叶洛亚 | Illuga | 岩 / 长柄武器 | 3 | [查看](https://gi.nanoka.cc/character/10000127) |
@@ -164,7 +164,7 @@
 | 10000132 | 布伦妮 | Prune | 风 / 法器 | 5 | [查看](https://gi.nanoka.cc/character/10000132) |
 | 10000133 | 桑多涅 | Sandrone | 冰 / 大剑 | 23 | [查看](https://gi.nanoka.cc/character/10000133) |
 | 10000134 | 旅行者 | Traveler | None / 弓 | 1 | [查看](https://gi.nanoka.cc/character/10000134) |
-| 10000135 | 旅行者 | Traveler | None / 弓 | 12 | [查看](https://gi.nanoka.cc/character/10000135) |
+| 10000135 | 旅行者 | Traveler | None / 弓 | 10 | [查看](https://gi.nanoka.cc/character/10000135) |
 | 10000136 | 米提亚 | Mitya | 雷 / 法器 | 4 | [查看](https://gi.nanoka.cc/character/10000136) |
 | 10000137 | 瓦列里 | Valeriy | 雷 / 单手剑 | — | [查看](https://gi.nanoka.cc/character/10000137) |
 | 10000140 | 沃雅妮莎 | Vodyanitsa | 水 / 法器 | 16 | [查看](https://gi.nanoka.cc/character/10000140) |
